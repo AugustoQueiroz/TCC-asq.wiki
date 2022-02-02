@@ -28,6 +28,8 @@
 
 
 ## REFERÊNCIAS
+
 [1] [R. Chikhi, k-mer data structures in sequence bioinformatics, HDR Thesis, 2021](http://rayan.chikhi.name/pdf/RChikhi-HDR.pdf)
+
 [2] [A. Limasset et al, Fast and Scalable Minimal Perfect Hashing for
-Massive Key Sets] (https://drops.dagstuhl.de/opus/volltexte/2017/7619/pdf/LIPIcs-SEA-2017-25.pdf)
+Massive Key Sets](https://drops.dagstuhl.de/opus/volltexte/2017/7619/pdf/LIPIcs-SEA-2017-25.pdf)
