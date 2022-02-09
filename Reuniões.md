@@ -17,7 +17,7 @@
 
 
 ## 09/02/2022 (A+P)
-- Referências p/ próx reunião [3][4]
+- Referências p/ próx reunião [3][4] [5 seção 3.1]
 
 
 
@@ -42,3 +42,5 @@ Massive Key Sets](https://drops.dagstuhl.de/opus/volltexte/2017/7619/pdf/LIPIcs-
 [3] [B. Langmead. Countmin sketch](https://www.youtube.com/watch?v=hJitoHv4rAU) 
 
 [4] [Priyanka Ghosh, Ananth Kalyanaraman. A Fast Sketch-based assembler for genomes](https://dl.acm.org/doi/pdf/10.1145/2975167.2975192) 
+
+[5] [Cormode, Yi. Small Summaries for Big Data](http://dimacs.rutgers.edu/~graham/ssbd.html)
