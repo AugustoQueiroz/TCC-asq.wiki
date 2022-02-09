@@ -16,6 +16,11 @@
 * **T4** Documentação do projeto = escrita da monografia.
 
 
+## 09/02/2022 (A+P)
+- Referências p/ próx reunião [3][4]
+
+
+
 ## 02/02/2022 (A+P)
 - Definição do cronograma
 - Estudar ref [2] p/ próx reunião
@@ -33,3 +38,7 @@
 
 [2] [A. Limasset et al, Fast and Scalable Minimal Perfect Hashing for
 Massive Key Sets](https://drops.dagstuhl.de/opus/volltexte/2017/7619/pdf/LIPIcs-SEA-2017-25.pdf)
+
+[3] [B. Langmead. Countmin sketch](https://www.youtube.com/watch?v=hJitoHv4rAU) 
+
+[4] [Priyanka Ghosh, Ananth Kalyanaraman. A Fast Sketch-based assembler for genomes](https://dl.acm.org/doi/pdf/10.1145/2975167.2975192) 
