@@ -24,6 +24,20 @@
 * **T3** Análise experimental comparativa do desempenho dos métodos propostos e implementados relativamente a outras alternativas repertoriadas na Tarefa T1
 * **T4** Documentação do projeto = escrita da monografia.
 
+## 23/02/2022 (A+P)
+- Discussão sobre implementação da Hash Table usando Fibonacci hashing, avaliando quantidade de falsos positivos e colisões de hash e fingerprint simultâneas.
+    - Taxa de FP foi por volta de 10% para um alfa = 0.5, e tem relação linear com alfa.
+    - Fibonacci hashing oferece uma distribuição muito boa tanto de hash quanto de fingerprints
+- Discussão sobre o processo de estimativa do número de k-mers (e, consequentemente, do tamanho necessário da Hash Table) baseado num conjunto inicial de *reads*, dado o tamanho total da sequência, e a cobertura das leituras.
+- Estudar e implementar o modelo CountMin + filtros de Bloom
+    - Usar o CountMin de forma semelhante a [4] para fazer a contagem dos diferentes k-mers, considerando um k-mer presente quando essa contagem for superior a um determinado *threshold* (ex.: a cobertura). Guardar, junto com o count, 4 bits com as *out edges* num esquema semelhante ao filtro de Bloom (as arestas são marcadas em todos os *buckets* associados com o dado k-mer, e as arestas de um k-mer são encontradas fazendo um & entre esses bits de todos os buckets). Uma possibilidade sendo que essa informação de arestas só é adicionada uma vez que a contagem ultrapassa o *threshold* definido.
+- Concluir a proposta do TG (*deadline* 28/02/2022):
+    - Título
+    - Resumo (máx. 10 linhas)
+    - Possíveis Avaliadores
+    - Cronograma
+    - Assinaturas
+
 
 ## 18/02/2022 (A+P)
 - Discussão sobre referência [4]
