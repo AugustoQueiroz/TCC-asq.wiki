@@ -24,6 +24,12 @@
 * **T3** Análise experimental comparativa do desempenho dos métodos propostos e implementados relativamente a outras alternativas repertoriadas na Tarefa T1
 * **T4** Documentação do projeto = escrita da monografia.
 
+## 04/04/2022 (A+P)
+- Conversa sobre resultados da Hash Table e função de hash para o modelo CountMin + Filtro de Bloom
+- Planejamento para começo da escrita da monografia (começando pelos experimentos uma vez que as implementações dos dois modelos estejam finalizadas)
+- Conversa sobre possíveis próximos passos depois da avaliação desses dois modelos: apresenta-los comparativamente, e depois propor uma alternativa "meio-termo" fazendo uso dos dois
+- Usar o UFPEThesis como modelo e o professor compartilhou o documento de orientações gerais
+
 ## 23/02/2022 (A+P)
 - Discussão sobre implementação da Hash Table usando Fibonacci hashing, avaliando quantidade de falsos positivos e colisões de hash e fingerprint simultâneas.
     - Taxa de FP foi por volta de 10% para um alfa = 0.5, e tem relação linear com alfa.
