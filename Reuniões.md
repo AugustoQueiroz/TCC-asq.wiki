@@ -2,11 +2,11 @@
 
 ## Datas Importantes
 
-| Atividade                                 | Data  |
-|:------------------------------------------|-------|
-| Entrega da Proposta                       | 28/02 |
-| Data Limite para Defesa                   | 16/05 |
-| Data Limite para Entrega do TCC Corrigido | 26/05 |
+| Atividade                                 |  Data   |
+|:------------------------------------------|---------|
+| ~Entrega da Proposta~                     | ~28/02~ |
+| Data Limite para Defesa                   |  16/05  |
+| Data Limite para Entrega do TCC Corrigido |  26/05  |
 
 ## Planejamento
 
