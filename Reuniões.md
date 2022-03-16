@@ -24,6 +24,16 @@
 * **T3** Análise experimental comparativa do desempenho dos métodos propostos e implementados relativamente a outras alternativas repertoriadas na Tarefa T1
 * **T4** Documentação do projeto = escrita da monografia.
 
+## 16/03/2022 (A+P)
+- Resultados da utilização da multiplicação e soma modular (o problema persistiu)
+    - Tentar ainda: a troca do tamanho da tabela para que não seja uma potência de 2, e exploração de outras possíveis fontes para o problema.
+
+## 09/03/2022 (A+P)
+- Conversa sobre resultados do hashing para o modelo CountMin (quantidade muito pequena de posições ocupadas em cada linha, resultando em muitas colisões)
+    - Possíveis soluções: Atualizar a função de hashing para usar multiplicação e soma modular, utilizar um W que não seja potência de 2
+- Investigação quanto as formas de definir um ponto de partida para a exploração
+    - Exploração do código fonte do Minia buscando como foi feito ali
+
 ## 04/04/2022 (A+P)
 - Conversa sobre resultados da Hash Table e função de hash para o modelo CountMin + Filtro de Bloom
 - Planejamento para começo da escrita da monografia (começando pelos experimentos uma vez que as implementações dos dois modelos estejam finalizadas)
