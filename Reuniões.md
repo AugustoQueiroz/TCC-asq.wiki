@@ -24,6 +24,20 @@
 * **T3** Análise experimental comparativa do desempenho dos métodos propostos e implementados relativamente a outras alternativas repertoriadas na Tarefa T1
 * **T4** Documentação do projeto = escrita da monografia.
 
+## 30/03/2022 (A+P)
+- Validação dos resultados prova de conceito -> Implementar a navegação em C++
+- Discussão sobre a narrativa do artigo
+    - Sketch CountMin funciona como um filtro mas, sendo navegável, pode ser utilizado diretamente
+    - Uma vez que as leituras acabam, o modelo HashTable pode ser utilizado para reduzir o tamanho do sketch
+        - A HashTable é construída a partir da navegação no sketch, sendo adicionados os vértices que são encontrados
+- Continuar guardando todos os k-mers iniciais, e deixar para pensar em uma forma diferente de definir os k-mers iniciais da navegação quando isso se mostrar um problema
+- Usar o genoma da *E. Coli* [7] para o teste
+    - Primeiro simulando as leituras sem erro
+    - Depois usando um dataset de leituras reais do SRA [8]
+
+
+## 23/03/2022 (A+P+N)
+
 ## 16/03/2022 (A+P)
 - Resultados da utilização da multiplicação e soma modular (o problema persistiu)
     - Tentar ainda: a troca do tamanho da tabela para que não seja uma potência de 2, e exploração de outras possíveis fontes para o problema.
@@ -91,3 +105,7 @@ Massive Key Sets](https://drops.dagstuhl.de/opus/volltexte/2017/7619/pdf/LIPIcs-
 [5] [Cormode, Yi. Small Summaries for Big Data](http://dimacs.rutgers.edu/~graham/ssbd.html)
 
 [6] [Skarupke, Malte. Fibonacci Hashing](https://probablydance.com/2018/06/16/fibonacci-hashing-the-optimization-that-the-world-forgot-or-a-better-alternative-to-integer-modulo/)
+
+[7] [Genoma *E. Coli*](http://ftp.ensemblgenomes.org/pub/bacteria/release-52/fasta/bacteria_0_collection/escherichia_coli_str_k_12_substr_mg1655_gca_000005845/dna/)
+
+[8] [SRA](https://www.ncbi.nlm.nih.gov/sra/?term=Escherichia+Coli+k+12+mg1655+WGS)
